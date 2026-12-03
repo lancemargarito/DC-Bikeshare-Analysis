@@ -12,7 +12,7 @@ let maps = [
     "routes_2023.png"
 ]
 
-let path = "/DC-Bikeshare_Analysis/maps/";
+let path = "/DC-Bikeshare-Analysis/maps/";
 
 for (let i = 0; i < maps.length; i++) {
     let filePath = path + maps[i];
