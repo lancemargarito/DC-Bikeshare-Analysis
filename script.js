@@ -91,7 +91,6 @@ let projects = [
 
 let textPanel = document.querySelector("#textPanel");
 
-
 // Used for adding new elements to existing html elements.
 function addElement(parent, tag, text) {
     let element = document.createElement(tag);
@@ -119,7 +118,6 @@ function addTable(parent, headers, rows) {
     }
 }
 
-// Using Chart JS, this function creates charts from results in other function.
 function addCombinedGraph(
     parent,
     title,
@@ -198,7 +196,7 @@ function addCombinedGraph(
     });
 }
 
-// Results compiled from projects array.
+// Compiled from projects array, in turn from analysisAndTables.py
 function showResults() {
     addElement(textPanel, "h1", "Results");
 
